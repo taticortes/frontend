@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Qué hook de React se utiliza para manejar efectos secundarios?",
+    "opciones": ["useState", "useContext", "useEffect", "useMemo"],
+    "respuestaCorrecta": 2,
+    "explicacion": "El hook `useEffect` se usa para sincronizar un componente con sistemas externos."
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Cuál es la principal característica de Next.js?",
+    "opciones": ["Manejo de estados globales", "Server-Side Rendering (SSR) por defecto", "Solo renderizado del lado del cliente (CSR)", "Gestión de bases de datos"],
+    "respuestaCorrecta": 1,
+    "explicacion": "Next.js permite Server-Side Rendering (SSR) y Static Site Generation (SSG)."
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Qué router utiliza Next.js 13+ por defecto?",
+    "opciones": ["Pages Router", "React Router Dom", "App Router", "Vue Router"],
+    "respuestaCorrecta": 2,
+    "explicacion": "A partir de la versión 13, Next.js introdujo el App Router."
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Cómo se llama el archivo que define el layout principal en Next.js App Router?",
+    "opciones": ["index.html", "layout.js/tsx", "main.css", "app.config"],
+    "respuestaCorrecta": 1,
+    "explicacion": "El archivo `layout.tsx` (o `.js`) define la interfaz de usuario compartida."
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Qué significa JSX en el contexto de React?",
+    "opciones": ["JavaScript XML", "JSON Extension", "JavaScript Extensible", "JQuery Syntax"],
+    "respuestaCorrecta": 0,
+    "explicacion": "JSX es una extensión de sintaxis para JavaScript."
+  },
+  {
+    "id": 6,
+    "pregunta": "¿Cuál es la forma de definir un componente de React?",
+    "opciones": ["Solo clases", "Solo funciones", "Clases o funciones (funcionales)", "Usando tags HTML"],
+    "respuestaCorrecta": 2,
+    "explicacion": "React permite la definición de componentes tanto a través de clases como de funciones."
+  },
+  {
+    "id": 7,
+    "pregunta": "¿Qué comando se usa para iniciar el servidor de desarrollo de Next.js?",
+    "opciones": ["npm build", "npm start", "npm dev", "npm run server"],
+    "respuestaCorrecta": 2,
+    "explicacion": "El comando estándar para iniciar el modo de desarrollo de Next.js es `npm run dev`."
+  },
+  {
+    "id": 8,
+    "pregunta": "¿En qué carpeta se colocan los archivos estáticos (imágenes, fuentes) en Next.js?",
+    "opciones": ["src/", "assets/", "public/", "static/"],
+    "respuestaCorrecta": 2,
+    "explicacion": "La carpeta `public/` se sirve directamente desde la raíz del dominio."
+  },
+  {
+    "id": 9,
+    "pregunta": "¿Qué librería de estilos es la recomendada en este proyecto?",
+    "opciones": ["Bootstrap", "Material UI", "Tailwind CSS", "SASS"],
+    "respuestaCorrecta": 2,
+    "explicacion": "Se recomienda Tailwind CSS para un desarrollo rápido y responsive."
+  },
+  {
+    "id": 10,
+    "pregunta": "¿Qué hook permite actualizar el estado de un componente funcional?",
+    "opciones": ["useReducer", "useState", "useMemo", "useCallback"],
+    "respuestaCorrecta": 1,
+    "explicacion": "El hook `useState` es el fundamental para añadir estado a componentes funcionales."
+  }
+]
