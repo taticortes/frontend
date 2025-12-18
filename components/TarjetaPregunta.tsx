@@ -1,10 +1,9 @@
-// frontend/components/TarjetaPregunta.tsx
-
 "use client";
 import React from 'react';
 import type { Pregunta, RespuestaRegistrada } from '../app/quiz/page'; 
 import { Temporizador } from './Temporizador'; 
 
+// Componente que representa la tarjeta de una pregunta individual.
 interface Props {
     pregunta: Pregunta;
     numPregunta: number;
@@ -84,7 +83,7 @@ export function TarjetaPregunta({
                         {respuestaUsuario.esCorrecta ? '✅ ¡Correcto!' : '❌ Incorrecto'}
                     </p>
                     <p className="text-gray-700 italic mb-4 text-sm">
-                        **Explicación:** {pregunta.explicacion}
+                        <strong>Explicación:</strong> {pregunta.explicacion}
                     </p>
 
                     <button

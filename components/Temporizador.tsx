@@ -1,12 +1,10 @@
-// frontend/components/Temporizador.tsx
-
 "use client";
 import React, { useEffect, useState } from 'react';
 
 interface Props {
-    tiempoTotalSegundos: number; 
-    enTiempoAgotado: () => void; 
-    preguntaActiva: boolean;    
+    tiempoTotalSegundos: number;
+    enTiempoAgotado: () => void;
+    preguntaActiva: boolean;
 }
 
 export function Temporizador({ tiempoTotalSegundos, enTiempoAgotado, preguntaActiva }: Props) {
@@ -17,13 +15,15 @@ export function Temporizador({ tiempoTotalSegundos, enTiempoAgotado, preguntaAct
         if (!preguntaActiva) return;
 
         const intervalo = setInterval(() => {
-            setTiempoRestante(prevTiempo => {
-                if (prevTiempo <= 1) {
+            setTiempoRestante(prev => {
+                if (prev <= 1) {
                     clearInterval(intervalo);
-                    enTiempoAgotado(); 
+                    setTimeout(() => {
+                        enTiempoAgotado();
+                    }, 0);
                     return 0;
                 }
-                return prevTiempo - 1;
+                return prev - 1;
             });
         }, 1000);
 
@@ -31,21 +31,15 @@ export function Temporizador({ tiempoTotalSegundos, enTiempoAgotado, preguntaAct
     }, [tiempoTotalSegundos, enTiempoAgotado, preguntaActiva]);
 
     const porcentaje = (tiempoRestante / tiempoTotalSegundos) * 100;
-    
-    const minutos = Math.floor(tiempoRestante / 60).toString().padStart(2, '0');
-    const segundos = (tiempoRestante % 60).toString().padStart(2, '0');
 
     return (
-        <div className="w-full bg-gray-200 rounded-full h-4 shadow-inner my-4">
+        <div className="w-full bg-indigo-900/30 rounded-full h-4 shadow-inner my-4 overflow-hidden border border-indigo-400/20">
             <div
-                className={`h-4 rounded-full transition-all duration-1000 ease-linear 
-                            ${porcentaje > 50 ? 'bg-green-500' : porcentaje > 20 ? 'bg-yellow-400' : 'bg-red-500'}`}
+                className={`h-full transition-all duration-1000 ease-linear ${
+                    porcentaje > 50 ? 'bg-green-400' : porcentaje > 20 ? 'bg-yellow-400' : 'bg-red-500'
+                }`}
                 style={{ width: `${porcentaje}%` }}
-            >
-                <span className="text-xs font-medium text-white px-2 leading-none text-center block">
-                    {minutos}:{segundos}
-                </span>
-            </div>
+            />
         </div>
     );
-} 
+}  

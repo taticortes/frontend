@@ -1,8 +1,5 @@
-// frontend/components/ResultadosFinales.tsx
-
 "use client";
 import React from 'react';
-// La ruta es relativa a la ubicación del archivo
 import type { Pregunta, RespuestaRegistrada } from '../app/quiz/page'; 
 
 interface ResultadoPregunta extends RespuestaRegistrada {
@@ -22,7 +19,7 @@ export function ResultadosFinales({ puntuacion, resultados, onReiniciar }: Props
 
     return (
         <div className="max-w-3xl w-full p-6 bg-white shadow-2xl rounded-xl border-t-8 border-indigo-600">
-            <h1 className="text-4xl font-extrabold text-indigo-700 text-center mb-6">🏆 Resultados Finales</h1>
+            <h1 className="text-4xl font-extrabold text-indigo-700 text-center mb-6"> Resultados Finales</h1>
 
             <div className="grid grid-cols-2 gap-4 text-center mb-8">
                 <div className="p-4 bg-indigo-50 rounded-lg shadow">
